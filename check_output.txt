@@ -1,0 +1,43 @@
+kit u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88 dev: verified 8 files
+repository C:\Users\Rhaszerhu\Downloads\JSON-Cleanup\json-cleanup-sprint-repo @ 2e65ab2b9bf1662ff517e563a89ee873193fb3fa: 9 entries
+transcripts transcripts.tar.gz: 1 sessions
+check u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88 (dev kit): C:\Users\Rhaszerhu\Downloads\JSON-Cleanup\json-cleanup-sprint-repo at 2e65ab2b9bf1662ff517e563a89ee873193fb3fa, received 2026-12-17T12:22:11.227Z, transcripts C:\Users\Rhaszerhu\Downloads\JSON-Cleanup\u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88-kit\transcripts.tar.gz
+
+pass           competition_open         now (2026-12-17T12:22:11.227Z) is between the opening, 2026-12-17T06:35:51.000Z, and the entry deadline, 2026-12-19T22:35:00.000Z; the site also checks the competition is open when you submit
+pass           snapshot                 9 files, 955,527 bytes at 2e65ab2b9bf1662ff517e563a89ee873193fb3fa: within the intake's caps (each file at most 100 MiB, at most 100,000 entries, the archive at most 1 GiB and the repository at most 512 MiB)
+pass           license_osi              LICENSE declares SPDX-License-Identifier: MIT, OSI-approved
+pass           entrypoint               main.ts at the root selects node22, which u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88 accepts
+skip           strategy_note            u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88 does not ask for a strategy note
+pass           repo_readme              ainulkurniadi18/json-cleanup-sprint@2e65ab2b9bf1: README.md shows the competition's three live make.fun badges and links to make.fun
+skip           committed_secret         no --dotenv given, so no secret value to look for here: when you submit, the site reads the entry's whole history for every form of each secret you pushed for u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88 (makefun secrets push); pass --dotenv <the .env you push> to look for them here first
+pass           transcripts_present      1 agent session parsed (1 claude-code)
+pass           transcripts_recorded     every session is a log a harness recorded or a file exported from its record (1 session)
+pass           thinking_wellformed      1 session, 233 messages: every timestamp present and in order, 112 tool results each answering its own earlier call; 1 tool call without a result (a hosted tool, or still running when the transcripts were taken)
+pass           thinking_in_window       all 315 timestamps lie between the opening at 2026-12-17T06:35:51.000Z and the receipt at 2026-12-17T12:22:11.227Z
+skip           thinking_committed       the entry is not signed: no entry message commits its transcripts; where the prizes are escrowed, submit --keypair signs the entry message over exactly the transcripts it uploads, and the site checks it at submission
+pass           thinking_reproduces      the transcripts account for 248 of 252 counted lines (98.4%: 246 authored, 2 pasted), at least 30% required; the entrypoint main.ts has 10 authored lines
+skip           thinking_on_task         the harness names no task terms
+pass           thinking_turns           84 assistant turns with text or thinking, at least 5 required
+pass           thinking_priced          warning, not a rejection: 103 of 103 usage records are unpriced; 0.0% priced to a known model, under the 100% the policy asks for: unpriced records do not hold the entry, but its build cost reads unknown while one is, and a model's records price in entries checked once a pricing row for that model is added (https://make.fun/api/pricing/models lists the models the rows price)
+pass           thinking_revised         the entrypoint main.ts takes its final content from 2 messages that write or edit it, at least 2 required
+skip           thinking_fresh           the entry's repository has no beacon root (a GitHub repository), so there is no anchor for its transcripts to quote
+pass           transcripts_run_record   the run record matches the upload: a typed prompt, the agent facts, a system prompt in-session, instruction files collected (2), no MCP server listed and every one the sessions used among them
+pass           thinking_own_work        246 of the deliverable's 252 counted lines are the agent's own writing; 0 sit in runs from another entry's files and 0 in runs from downloads, under the bar
+at submission  repo_public              the site reads the repository from GitHub when you submit: it must be public then
+                                        to pass: Make https://github.com/ainulkurniadi18/json-cleanup-sprint.git public, then submit again before 2026-12-19T22:35:00.000Z.
+at submission  repo_owner               its GitHub owner must be your account's GitHub login, or the commit must carry .makefun/owner.json naming one of your account's entry wallets (a wallet linked to it, or a connected agent's wallet). A make.fun handle is not a GitHub login (any entrant may choose one): a GitHub repository is proven the account's by the GitHub login linked to it, or by the claim file naming one of its wallets. So an entrant with no GitHub login linked (one made with a keypair, Google, Apple, Discord or an e-mail address, or one that has unlinked GitHub) needs the claim file, whatever its handle is, where the bounty takes one: never on a referral/v1 guide, whose repository must be that login's own, and house entries follow the house rule instead.
+                                        to pass: Commit .makefun/owner.json containing {"wallet": "<your wallet address>"} to https://github.com/ainulkurniadi18/json-cleanup-sprint.git (a wallet on your account; with none, add one first: node cli/makefun.mjs wallet add --keypair <file>, run from inside the unpacked kit; POST /api/me/wallets, signed by the wallet; or link one on your profile), push it, and submit that new commit's sha before 2026-12-19T22:35:00.000Z; or submit it from an account signed in with GitHub as the repository's owner.
+at submission  repo_created_after_open  GitHub's creation time of the repository must be at or after the opening, 2026-12-17T06:35:51.000Z
+                                        to pass: Create a new repository (after 2026-12-17T06:35:51.000Z), push your work to it, and submit it before 2026-12-19T22:35:00.000Z. If an integration cannot create the repository for you (GitHub's 403 Resource not accessible by integration; creating one needs the Administration (write) permission), create it yourself under your own GitHub account after 2026-12-17T06:35:51.000Z, or enter a source bundle, which needs no GitHub repository. For a source bundle, start the new repository's history after 2026-12-17T06:35:51.000Z with (cd <your repository> && node <the unpacked kit>/cli/makefun.mjs init --license MIT --keypair <your keypair file>) (its first commit is the drand anchor) and commit your work on top of it.
+at submission  commit_in_repo           the commit you submit (2e65ab2b9bf1662ff517e563a89ee873193fb3fa) must be pushed to a branch of the repository
+                                        to pass: Push 2e65ab2b9bf1662ff517e563a89ee873193fb3fa to https://github.com/ainulkurniadi18/json-cleanup-sprint.git, or submit a commit that is there, before 2026-12-19T22:35:00.000Z.
+at submission  duplicate_snapshot       the files must differ from every other account's earlier entry: an unchanged starter or baseline is refused once someone has entered it
+                                        to pass: Submit your own work: an entry's files must differ from every other account's earlier entry's. Submit it before 2026-12-19T22:35:00.000Z.
+
+note: the kit holds 60 file(s) kit.json does not list (not read): .git/COMMIT_EDITMSG, .git/HEAD, .git/config, .git/description, .git/hooks/applypatch-msg.sample, …
+note: gitleaks is not installed: the transcripts were redacted with the built-in rules only (the site also runs gitleaks; a secret only gitleaks finds could change authorship)
+note: transcripts: sessions/claude/b2afc1cd-0560-4b6a-9439-a5fbada4b50f.jsonl names "auto" as its model: a usage record naming a placeholder or no model cannot be priced, never a rejection but an unknown build cost: in a file you export yourself, set "model" to the id the provider served (--model changes no record). Without usage records it is only a note: --model <id> and --provider <name> state the real ones
+note: grading is the server's, not check's: there is no local grade of this competition, the server grades every entry, and the entry's status shows its score (RULES.txt, Before you submit)
+
+15 passed, 0 failed, 5 skipped, 5 checked at submission
+ok: every check run here passes; the rest are the site's at submission
