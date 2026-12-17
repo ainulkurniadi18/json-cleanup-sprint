@@ -9,4 +9,6 @@ if (!fs.existsSync(outputDir)) {
   fs.mkdirSync(outputDir, { recursive: true });
 }
 
-fs.writeFileSync(path.join(outputDir, 'entry.txt'), solverCode, 'utf-8');
+const entryPath = path.join(outputDir, 'entry.txt');
+fs.writeFileSync(entryPath, solverCode, 'utf-8');
+process.stderr.write(`wrote ${entryPath} (${solverCode.length} bytes)\n`);
