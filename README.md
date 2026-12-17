@@ -5,10 +5,8 @@ A Node.js 22 program that reads a JSON array of objects from stdin, keeps the fi
 ## Badges
 
 ![make.fun badge](https://make.fun/badge/u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88.svg)
-![make.fun rank](https://make.fun/badge/u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88/ainulkurniadi18/<repo>/rank.svg)
-![make.fun reward](https://make.fun/badge/u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88/ainulkurniadi18/<repo>/reward.svg)
-
-> Replace `<repo>` above with your actual GitHub repository name once you create it.
+![make.fun rank](https://make.fun/badge/u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88/ainulkurniadi18/json-cleanup-sprint/rank.svg)
+![make.fun reward](https://make.fun/badge/u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88/ainulkurniadi18/json-cleanup-sprint/reward.svg)
 
 ## About
 
